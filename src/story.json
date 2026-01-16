@@ -1,0 +1,48 @@
+{
+    "stroy":[
+        {
+            "name":"TigerShroff",
+            "img":"https://imgs.search.brave.com/cBQSxYgGO58qU0nMG3KjDuRnEYHClQuCekYlFF5_wlc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvMzE4/MzYwNS5qcGc"
+        },
+        {
+            "name": "ShiddarthMalhotra",
+            "img":"https://imgs.search.brave.com/ot4mcTyR8jyd1LTQrsyI74um36EDVZdBaR10dO32Ntc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTU3/MzAxNDM1L3Bob3Rv/L21hcnJha2VjaC1t/b3JvY2NvLWluZGlh/bi1hY3Rvci1zaWRo/YXJ0aC1tYWxob3Ry/YS1hcnJpdmVzLWZv/ci10aGUtdHJpYnV0/ZS10by1oaW5kaS1j/aW5lbWEtYXQuanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPTZD/bjdFLWNLckdHTm9D/WDM3OU0ybjZTeVNs/LTMtT0xuTW1TQllQ/c09lelU9"
+        },
+        {
+            "name":"ArjunKapoor",
+            "img":"https://imgs.search.brave.com/dsdBkArI9BNETgfvmUGcCevXECXvT6-htfTn1oGbaAw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMjE4/MjU0NDY1Ni9waG90/by9ib2xseXdvb2Qt/YWN0b3ItYXJqdW4t/a2Fwb29yLXBvc2Vz/LWZvci1waG90b2dy/YXBocy1kdXJpbmct/dGhlLXByb21vdGlv/bi1vZi1oaXMtaW5k/aWFuLWhpbmRpLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1B/RVNIbXFmSndWNHhX/ZmlVRkh2V25kWnlf/MkczN25ZVUFoVGJV/cy16QUNrPQ"
+        },
+        {
+            "name":"ShahidKapoor",
+            "img":"https://imgs.search.brave.com/ieWoVfZF9qll3EPlVhQmHzUJ_aTGi8qmrWRhgz3QAqI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzRiLzg5/LzkzLzRiODk5M2Mz/YTMzM2IxNWI4ZWZk/MjNkODFiN2ZkNDlh/LmpwZw"
+        },
+        {
+            "name":"RanveerSingh",
+            "img":"https://imgs.search.brave.com/bPKFkb5LO5FV1133nVi6ka-DLhJNhM0nRvbCPvH6L0c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudG9paW1nLmNv/bS90aHVtYi8xMjE0/NDA3MjcuanBnP2lt/Z3NpemU9MjM0NTYm/cGhvdG9pZD0xMjE0/NDA3Mjcmd2lkdGg9/NjAwJnJlc2l6ZW1v/ZGU9NA"
+        },
+        {
+            "name":"RanveerKapoor",
+            "img":"https://imgs.search.brave.com/o_ZNBsO-avrudkikT80kQV_FKnxvD9-z-0EllNT77sU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvcmFu/YmlyLWthcG9vci10/YW1hc2hhLW1rbGg3/cmh5cWYzang5MXMu/anBn"
+        },
+        {
+"name":"Prabhas",
+"img":"https://imgs.search.brave.com/1hs6cOtx8UvncDfrFS1CVkjiuxpLIwe7SXm9UZgYaYg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvcHJh/Ymhhcy1zaW1wbGUt/cG9ydHJhaXQtdWYz/N2JxNmhkd2xpOHY1/YS5qcGc"
+        },
+        {
+            "name":"Yash",
+            "img":"https://imgs.search.brave.com/1nfeIL8JsobW1s-jei6Xjr40ZSkduFfT56orRxhUu8M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvZmFt/b3VzLWNlbGVicml0/eS1yb2NraW5nLXN0/YXIteWFzaC00ay05/amIzMHYzcjMweTl2/ZDdwLmpwZw"
+        },
+        {
+            "name":"ViratKohli",
+            "img":"https://imgs.search.brave.com/r0EEXFZQGrrU7nbtxWQ8U4Fzy5L2r-1ALmALrhM-cq0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvZmVhdHVy/ZWQvdmlyYXQta29o/bGktcGljdHVyZXMt/eWM4ZGZwY2pzc3Az/czRzZS5qcGc"
+        },
+        {
+            "name":"RashmikaMandhana",
+            "img":"https://imgs.search.brave.com/aaXepXjsoGANcJZxruG4prOcQg1Wq-MpDJ5QFh0kSWg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMjIx/OTAwMzk2My9waG90/by9tdW1iYWktbWFo/YXJhc2h0cmEtaW5k/aWEtaW5kaWFuLWZp/bG0tYWN0cmVzcy1y/YXNobWlrYS1tYW5k/YW5uYS1hdHRlbmRz/LXRoZS1zb25nLWxh/dW5jaC1vZi1oZXIu/anBnP3M9NjEyeDYx/MiZ3PTAmaz0yMCZj/PU0zX0Y0OG5nRHhU/RG5wNDNKN3pMbUd3/T2dRaDFVX0NWdkJT/dHFrQWYtTjQ9"
+        },
+        {
+            "name":"SonamBajwa",
+            "img":"https://imgs.search.brave.com/HGp6aO1kMoiL6XJPWL57GyZa6gyz1jiKmCQOleP1oxM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvNjUz/NTc3Ny5qcGc"
+        }
+    ]
+}
